@@ -8,15 +8,30 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "TitleFont";
+  src: url("/fonts/AnthropicSerif.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* -------------------------
    Root Font Variables
 -------------------------- */
 :root {
   --font-main: "MainFont", sans-serif;
+  --font-title: "TitleFont", sans-serif;
 }
 
 body,
 html {
   overflow-x: hidden;
   font-family: var(--font-main);
+}
+
+.font-title {
+  @apply font-sans;
+  font-family: var(--font-title);
+  font-feature-settings: "ss04" on;
 }

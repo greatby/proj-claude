@@ -8,6 +8,7 @@ import HowUse from "@/components/HowTo";
 import LearnSection from "@/components/LearnSection";
 import ClaudeModelsSection from "@/components/ModelSection";
 import Navbar from "@/components/Navbar";
+import Testimonials from "@/components/Testimonials";
 import React from "react";
 
 const LandingPage = () => {
@@ -22,6 +23,7 @@ const LandingPage = () => {
       <ClaudeModelsSection />
       <CardsSection />
       <LearnSection />
+      <Testimonials />
       <Footer />
     </>
   );
